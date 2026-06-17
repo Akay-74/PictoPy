@@ -42,7 +42,7 @@
     "@vitejs/plugin-react-swc": "^3.5.0",
     "autoprefixer": "^10.4.20",
     "aws-cdk": "^2.161.1",
-    "aws-cdk-lib": "^2.161.1",
+    "aws-cdk-lib": "^2.246.0",
     "constructs": "^10.3.0",
     "esbuild": "^0.24.0",
     "eslint": "^9.9.0",
